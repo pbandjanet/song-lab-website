@@ -73,3 +73,5 @@ exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - news
+  - _posts
