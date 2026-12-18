@@ -1,5 +1,32 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1038/s41586-026-11432-4
+  title: FOS binding sites shape evolution of human activity-dependent gene programs
+  authors:
+  - Ava C. Carter
+  - Gabriel T. Koreman
+  - Jillian E. Petrocelli
+  - Josephine E. Robb
+  - Evan M. Bushinsky
+  - Sara K. Trowbridge
+  - Qin He
+  - Anne Bruun Rovsing
+  - Abraham J. Waldman
+  - Jennifer E. Phillips-Cremins
+  - Neville E. Sanjana
+  - Siwei Chen
+  - Konrad J. Karczewski
+  - David M. Kingsley
+  - Christopher A. Walsh
+  - Janet H. T. Song
+  - Michael E. Greenberg
+  publisher: Nature
+  date: '2026-12-16'
+  link: https://doi.org/hcx5rc
+  orcid: 0000-0002-7898-0227
+  janet-song: true
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1038/s41586-026-11236-6
   title: Transcriptomic convergence and the female protective effect in autism
   authors:
